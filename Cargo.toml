@@ -1,0 +1,38 @@
+[package]
+name = "velo-browser"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+readme = "README.md"
+description = "Velo Browser - Ultra-lightweight Rust browser uniting Chrome, Edge, Vivaldi, Brave, and uBlock Origin Lite strengths"
+keywords = ["browser", "rust", "webview2", "lightweight", "adblock"]
+categories = ["web-programming", "gui"]
+
+[dependencies]
+tao = "0.38"
+wry = { version = "0.58", features = ["devtools"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "ico", "jpeg", "webp"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39.1"
+windows-core = "0.62.2"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Networking_WinHttp",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_ProcessStatus",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,4 @@
+sau khi làm xong 1 ca đảm bảo hãy ghi những gì vô đây
+1. chia công việc theo thứ tự ví dụ -> nếu bạn làm UI thì tuyệt đối không đụng vô tính năng rất dễ bị xung đột )
+2. hãy ghi log vào đúng số thứ tự của bạn ví dụ member4 thì ghi vào member4.txt -> chỉ cần ghi + ( thêm tính năng , đổi mới ) - ( là bỏ tính năng , tối ưu ,)
+3. hãy ghi theo định dạng như sau : + thêm tính năng dịch ngôn ngữ , - gỡ bỏ tính năng ghi chú ( lý do ) ( và tạo 1 backup trước khi xóa )
